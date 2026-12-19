@@ -1,4 +1,3 @@
-
 # Week 1 Assignment: All About Me
 
 # Creating variables about myself
